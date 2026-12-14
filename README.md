@@ -7,3 +7,4 @@ Bu günlükte bilgisayar mühendisliğine giriş dersinde öğrendiğim konular�
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 14.12.2026 | İki sayıdan büyük olanı bulma algoritması | [iki-sayidan-buyuk-olan.md](algoritmalar/iki-sayidan-buyuk-olan.md) |
