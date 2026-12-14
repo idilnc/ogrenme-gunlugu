@@ -1,7 +1,7 @@
 # İki Sayıdan Büyük Olanı Bulma Algoritması
 
 ## Nerede karşılaştım?
-Algoritma konusunu bilgisayar mühendiliğine giriş ve programlama dersine çalışırken ders videolarındaki örneklerde gördüm.
+Algoritma konusunu bilgisayar mühendisliğine giriş ve programlama dersine çalışırken ders videolarındaki örneklerde gördüm.
 
 ## Ne öğrendim?
 Bu örnekte algoritmanın, bir problemi çözmek için adımları sırayla uygulamak olduğunu öğrendim. İki sayıyı karşılaştırıp büyük olanı buluyoruz. Sayılar aynıysa eşit olduklarını belirtiyoruz.
