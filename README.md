@@ -1,4 +1,4 @@
-# ogrenme-gunlugu
+# öğrenme günlüğüm
 
 Bu günlükte bilgisayar mühendisliğine giriş dersinde öğrendiğim konuları kısa notlar ve örneklerle açıklıyorum
 
